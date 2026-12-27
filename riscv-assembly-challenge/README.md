@@ -2,9 +2,6 @@
 
 My assignment for the RISC-V ISA lab module. It has 3 assembly programs and some written files. All the programs are written for the RARS simulator.
 
-**Name:** (your name here)
-**Roll no:** (your roll no here)
-
 ## Files
 
 | File | What it is |
