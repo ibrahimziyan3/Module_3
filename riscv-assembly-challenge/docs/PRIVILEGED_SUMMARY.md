@@ -1,7 +1,5 @@
 # RISC-V Privileged Architecture Summary
 
-(Based on Privileged Spec Chapter 3, sections 3.1-3.4: machine-level CSRs, machine-mode instructions, reset, NMIs)
-
 ## Privilege levels
 
 RISC-V has different privilege levels so that low-privilege code (like a user program) can't mess with the system. The current level is stored in 2 bits.
